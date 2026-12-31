@@ -1,0 +1,22 @@
+[project]
+name = "pg-expiry"
+version = "0.1.0"
+description = "List PostgreSQL roles with an expiry date: what expired, what is about to, and what still has open sessions. Read-only."
+readme = "README.md"
+license = "MIT"
+license-files = ["LICENSE"]
+requires-python = ">=3.10"
+dependencies = []
+
+[project.scripts]
+pg-expiry = "pg_expiry:main"
+
+[project.urls]
+Repository = "https://github.com/FranciscoZanonDP/pg-expiry"
+
+[build-system]
+requires = ["hatchling>=1.27"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel]
+include = ["pg_expiry.py"]
